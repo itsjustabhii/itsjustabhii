@@ -1,5 +1,5 @@
 # 💫 About Me:
-Node.js Developer with 3 years of experience at IBM, specializing in Node.js, Express.js, <br>MongoDB and React.js. Skilled in developing scalable RESTful APIs, integrating third-party services, <br>and contributing to large-scale enterprise projects such as Airbus software. 
+Node.js Developer with 3.6 years of experience at IBM, specializing in Node.js, Express.js, <br>MongoDB and React.js. Skilled in developing scalable RESTful APIs, integrating third-party services, <br>and contributing to large-scale enterprise projects such as Airbus software. 
 
 
 ## 🌐 Socials:
